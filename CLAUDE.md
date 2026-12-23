@@ -64,6 +64,7 @@ wildtigerdesign.com (Vercel)
 | Web Hosting | `web-hosting.html` | $150 setup + $25/mo |
 | AI Consulting | `ai-consulting.html` | $50/hour |
 | Software Development | `software-development.html` | Custom quoted per project |
+| Game Development | `game-development.html` | Custom games starting at $2,500 |
 
 **Software Development** covers: mobile apps (iOS & Android), web apps, desktop apps, and custom SaaS/CRMs for enterprise businesses.
 
@@ -93,6 +94,10 @@ The API key `AIzaSyAwCl4sPUWqaBgiddfJwPEpeGsuw5sUNrk` is hardcoded in `js/websit
 | `portfolio-customcontrols.html` | Custom Controls of GA project detail → https://customcontrolsga.com/ |
 | `portfolio-drparkrx.html` | DrParkRx pharmacy project detail → https://drsparkrx.com/ |
 | `portfolio-clinicnetworking.html` | Clinic Networking IT services detail → https://clinicnetworking.com/ |
+| `portfolio-willas-fish-island.html` | Willa's Fish Island game: play link, ROM download, emulator install steps |
+| `game-development.html` | Game Development service page (custom games from $2,500) |
+| `games/willas-fish-island.html` | The playable browser game (self-contained) |
+| `downloads/WillasFishIsland.gba` | GBA ROM download |
 | `web-design.html` | Web design services page |
 | `web-hosting.html` | Web hosting services page |
 | `ai-consulting.html` | AI consulting services with values carousel |

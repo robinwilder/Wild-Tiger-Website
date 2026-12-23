@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Development - Wild Tiger Design</title>
+    <meta name="description" content="Custom retro-style games starring your family or brand, playable in the browser and on handheld emulators. Starting at $2,500.">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#146765',
+                        'accent': '#4d65ff',
+                        'dark': '#0a0a0f',
+                        'dark-lighter': '#1a1a2e',
+                    },
+                },
+            },
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-dark text-white antialiased">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300">
+        <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
+            <div class="flex items-center justify-between py-6">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <img src="tigerlogoforweb.png" alt="Wild Tiger Design" class="h-10 w-auto">
+                    <span class="text-xl font-bold">Wild Tiger Design</span>
+                </a>
+
+                <div class="hidden lg:flex items-center space-x-10">
+                    <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                    <a href="portfolio.html" class="text-gray-300 hover:text-white transition-colors">Portfolio</a>
+                    <a href="index.html#services" class="text-gray-300 hover:text-white transition-colors">Services</a>
+                    <a href="toolbox.html" class="text-gray-300 hover:text-white transition-colors">Toolbox</a>
+                    <a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="index.html#contact" class="px-6 py-3 bg-white text-primary rounded-lg hover:bg-white/90 transition-all font-medium">
+                        Contact
+                    </a>
+                </div>
+
+                <button id="mobile-menu-btn" class="lg:hidden p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-dark-lighter border-t border-gray-800">
+            <div class="px-6 py-6 space-y-4">
+                <a href="index.html" class="block text-gray-300 hover:text-white transition-colors">Home</a>
+                <a href="portfolio.html" class="block text-gray-300 hover:text-white transition-colors">Portfolio</a>
+                <a href="index.html#services" class="block text-gray-300 hover:text-white transition-colors">Services</a>
+                <a href="toolbox.html" class="block text-gray-300 hover:text-white transition-colors">Toolbox</a>
+                <a href="about.html" class="block text-gray-300 hover:text-white transition-colors">About</a>
+                <a href="index.html#contact" class="block px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90 transition-all font-medium text-center">
+                    Contact
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[50vh] flex items-center pt-32 overflow-hidden">
+        <div class="absolute inset-0"><img src="images/portfolio/willas-fish-island-bike.png" alt="" class="w-full h-full object-cover opacity-20" style="image-rendering:pixelated"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark/40 via-dark/70 to-dark"></div>
+        <div class="relative max-w-[1400px] mx-auto px-6 lg:px-12 py-20 w-full">
+            <div class="max-w-3xl">
+                <p class="text-primary font-semibold uppercase tracking-wider mb-4">Game Development</p>
+                <h1 class="text-4xl lg:text-6xl font-bold leading-[1.1] tracking-tight mb-6">Custom Games, Made Just for You</h1>
+                <p class="text-xl text-gray-400 leading-relaxed mb-8">Retro-style adventure games starring your kids, your family, your team or your brand. Play them in any web browser, and on handheld game emulators too.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="index.html#contact" class="inline-flex items-center px-8 py-4 bg-white text-primary rounded-lg font-semibold hover:bg-white/90 transition-all text-lg">Start Your Game <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+                    <a href="portfolio-willas-fish-island.html" class="inline-flex items-center px-8 py-4 border border-gray-600 text-white rounded-lg font-semibold hover:border-primary transition-all text-lg">See an Example</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative py-16">
+        <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-24">
+                <div>
+                    <h2 class="text-3xl lg:text-4xl font-bold mb-6">A one-of-a-kind gift or promo</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-6">We design the characters, write the story and build the whole game. Your people become the heroes, with their own faces in the dialog boxes, their own pets tagging along and inside jokes hidden in the world.</p>
+                    <ul class="space-y-4 text-lg text-gray-400">
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Classic handheld look with detailed pixel art</span></li>
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Your family, friends, staff or mascot as characters</span></li>
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>A story with quests, items, collectibles and an ending</span></li>
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Plays in any browser on phones, tablets and computers</span></li>
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Optional Game Boy Advance ROM for Anbernic, muOS and other emulators</span></li>
+                        <li class="flex items-start"><svg class="w-6 h-6 text-primary mr-4 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg><span>Hosted online with a link you can share</span></li>
+                    </ul>
+                </div>
+                <a href="portfolio-willas-fish-island.html" class="block group">
+                    <img src="images/portfolio/willas-fish-island-fishing.png" alt="Willa's Fish Island gameplay" class="w-full rounded-2xl border border-gray-800 group-hover:border-primary/50 transition-all" style="image-rendering:pixelated" loading="lazy">
+                    <p class="text-gray-400 mt-4 text-center group-hover:text-primary transition-colors">Willa's Fish Island, a game we built for a family &rarr;</p>
+                </a>
+            </div>
+
+            <div class="max-w-3xl mx-auto mb-24">
+                <div class="p-10 bg-dark-lighter rounded-2xl border border-primary/50 text-center">
+                    <p class="text-primary font-semibold uppercase tracking-wider mb-2">Custom Game</p>
+                    <p class="text-gray-400 mb-2">Starting at</p>
+                    <p class="text-6xl font-bold mb-6">$2,500</p>
+                    <p class="text-gray-400 text-lg mb-8">The final price depends on the size of the game: how many areas, characters, minigames and story chapters you want, and whether you'd like the handheld ROM version too. We'll give you a clear quote before any work starts.</p>
+                    <a href="index.html#contact" class="inline-flex items-center px-8 py-4 bg-white text-primary rounded-lg font-semibold hover:bg-white/90 transition-all text-lg">Get a Quote <svg class="ml-2 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></a>
+                </div>
+            </div>
+
+            <h2 class="text-3xl lg:text-4xl font-bold mb-10 text-center">How it works</h2>
+            <div class="grid md:grid-cols-4 gap-6 mb-12">
+                <div class="p-6 bg-dark-lighter rounded-2xl border border-gray-800"><p class="text-3xl font-bold text-primary mb-3">1</p><h3 class="text-xl font-bold mb-2">Tell us your idea</h3><p class="text-gray-400">Who stars in it, what the adventure is and who it's for.</p></div>
+                <div class="p-6 bg-dark-lighter rounded-2xl border border-gray-800"><p class="text-3xl font-bold text-primary mb-3">2</p><h3 class="text-xl font-bold mb-2">We design it</h3><p class="text-gray-400">Characters, maps and story, shared with you as we go.</p></div>
+                <div class="p-6 bg-dark-lighter rounded-2xl border border-gray-800"><p class="text-3xl font-bold text-primary mb-3">3</p><h3 class="text-xl font-bold mb-2">Play and tweak</h3><p class="text-gray-400">Try early builds and ask for changes along the way.</p></div>
+                <div class="p-6 bg-dark-lighter rounded-2xl border border-gray-800"><p class="text-3xl font-bold text-primary mb-3">4</p><h3 class="text-xl font-bold mb-2">Launch</h3><p class="text-gray-400">Get your shareable game link and, if you chose it, your ROM file.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800 py-12 mt-20">
+        <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="tigerlogoforweb.png" alt="Wild Tiger Design" class="h-8 w-auto">
+                        <span class="text-lg font-bold">Wild Tiger Design</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Empowering businesses with cutting-edge digital solutions that drive real results.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-primary transition-colors">Portfolio</a></li>
+                        <li><a href="toolbox.html" class="text-gray-400 hover:text-primary transition-colors">Toolbox</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition-colors">About</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="web-design.html" class="text-gray-400 hover:text-primary transition-colors">Web Design</a></li>
+                        <li><a href="web-hosting.html" class="text-gray-400 hover:text-primary transition-colors">Web Hosting</a></li>
+                        <li><a href="ai-consulting.html" class="text-gray-400 hover:text-primary transition-colors">AI Consulting</a></li>
+                        <li><a href="software-development.html" class="text-gray-400 hover:text-primary transition-colors">Software Development</a></li>
+                        <li><a href="game-development.html" class="text-gray-400 hover:text-primary transition-colors">Game Development</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">&copy; 2026 Wild Tiger Design. All rights reserved.</p>
+                <div class="flex gap-6 text-sm">
+                    <a href="privacy-policy.html" class="text-gray-400 hover:text-primary transition-colors">Privacy Policy</a>
+                    <a href="terms-of-service.html" class="text-gray-400 hover:text-primary transition-colors">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('bg-dark/95', 'backdrop-blur-lg', 'shadow-lg');
+            } else {
+                navbar.classList.remove('bg-dark/95', 'backdrop-blur-lg', 'shadow-lg');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
